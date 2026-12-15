@@ -1,0 +1,20 @@
+title: spideyctf
+description: allegedly blue team.
+author: spideyctf
+url: "https://spideyctf.github.io"
+baseurl: ""
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+github_username: spideyctf
+twitter_username: spideyctf
+
+permalink: /:year/:month/:title/
+header_pages:
+  - about.md
+
+exclude:
+  - README.md
